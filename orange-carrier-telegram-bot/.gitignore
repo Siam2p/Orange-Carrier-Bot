@@ -1,0 +1,4 @@
+.env
+seen_records.json
+__pycache__/
+.venv/
